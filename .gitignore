@@ -1,0 +1,15 @@
+.venv/
+.python-version
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+uv.lock
+uv_cache/
+.cache/
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
